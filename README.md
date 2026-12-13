@@ -6,7 +6,7 @@ Un système Android (AOSP) pour le Nothing Phone (4b), dont le code ajouté par 
 **État : en préparation.** Rien n'a encore été installé sur un téléphone ; la prochaine étape
 est le déverrouillage du bootloader.
 
-Site et guide : https://maxlestage.github.io/customFirmware/ · https://customfirmware-417dcda3fe66.herokuapp.com/
+Site et guide : https://maxlestage.github.io/customFirmware/ · https://customfirmware.onrender.com/
 
 ## Le dépôt
 
